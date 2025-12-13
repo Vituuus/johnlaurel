@@ -1,4 +1,4 @@
-html{
+html,body{
 	margin: 0;
 	padding: 0;
 }
@@ -6,19 +6,24 @@ html{
 .navigationBar ul a{
  text-decoration: none;
  color: white;
- padding: 20px;
- margin-left: 50px;
- line-height: 2.5em;
- font-size: 2em;
+ padding: 15px;
+ line-height: 2em;
+ font-size: 1.5em;
 }
 .navigationBar ul{
-	background: black;
 	list-style: none;
 	display:flex;
+	margin: auto;
+	padding: 10px;
 }
 .navigationBar a:hover{
 	background: white;
 	color: black;
+}
+.navigationBar{
+	background-color: black;
+	margin: 0;
+	display: flex;
 }
 
 /*.navigationBar .selectItem{
